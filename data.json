@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11 14:51",
+  "updated_at": "29.11 15:15",
   "offers": [
     {
       "country": "Индия",
@@ -11,7 +11,7 @@
       "checkin": "15.03.2027",
       "checkout": "29.03.2027",
       "nights": 14,
-      "price": 121712,
+      "price": 122536,
       "stops": 0,
       "duration_hours": null,
       "links": [
@@ -43,7 +43,7 @@
       "checkin": "19.03.2027",
       "checkout": "06.04.2027",
       "nights": 18,
-      "price": 133504,
+      "price": 134406,
       "stops": 0,
       "duration_hours": null,
       "links": [
@@ -75,7 +75,7 @@
       "checkin": "03.04.2027",
       "checkout": "18.04.2027",
       "nights": 15,
-      "price": 116280,
+      "price": 117066,
       "stops": 1,
       "duration_hours": 11.0,
       "links": [
@@ -107,7 +107,7 @@
       "checkin": "24.03.2027",
       "checkout": "08.04.2027",
       "nights": 15,
-      "price": 130008,
+      "price": 130888,
       "stops": 1,
       "duration_hours": 20.6,
       "links": [
@@ -139,7 +139,7 @@
       "checkin": "21.03.2027",
       "checkout": "09.04.2027",
       "nights": 19,
-      "price": 149470,
+      "price": 150482,
       "stops": 1,
       "duration_hours": 23.2,
       "links": [
@@ -171,7 +171,7 @@
       "checkin": "04.04.2027",
       "checkout": "21.04.2027",
       "nights": 17,
-      "price": 121880,
+      "price": 122704,
       "stops": 1,
       "duration_hours": 20.8,
       "links": [
