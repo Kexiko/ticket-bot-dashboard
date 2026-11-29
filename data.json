@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11 18:51",
+  "updated_at": "29.11 19:51",
   "offers": [
     {
       "country": "Индия",
@@ -62,38 +62,6 @@
         {
           "name": "Яндекс Путешествия",
           "url": "https://travel.yandex.ru/hotels/goa/?checkinDate=2027-03-19&checkoutDate=2027-04-06&adults=2"
-        }
-      ]
-    },
-    {
-      "country": "Китай",
-      "group": "Китай (самый дешёвый)",
-      "city": "Шанхай",
-      "origin": "SVX",
-      "origin_name": "Екатеринбург",
-      "destination": "SHA",
-      "checkin": "24.03.2027",
-      "checkout": "08.04.2027",
-      "nights": 15,
-      "price": 130888,
-      "stops": 1,
-      "duration_hours": 20.6,
-      "links": [
-        {
-          "name": "Aviasales",
-          "url": "https://www.aviasales.ru/search/SVX2303SHA08042"
-        },
-        {
-          "name": "Trip.com",
-          "url": "https://www.trip.com/hotels/list?city=2&cityName=Shanghai&checkIn=2027-03-24&checkOut=2027-04-08&adult=2&children=0&crn=1"
-        },
-        {
-          "name": "Островок",
-          "url": "https://ostrovok.ru/hotel/china/shanghai/?search=yes&dates=24.03.2027-08.04.2027&guests=2"
-        },
-        {
-          "name": "Яндекс Путешествия",
-          "url": "https://travel.yandex.ru/hotels/shanghai/?checkinDate=2027-03-24&checkoutDate=2027-04-08&adults=2"
         }
       ]
     },
@@ -168,28 +136,28 @@
       "origin": "SVX",
       "origin_name": "Екатеринбург",
       "destination": "BKK",
-      "checkin": "04.04.2027",
-      "checkout": "21.04.2027",
-      "nights": 17,
-      "price": 122704,
-      "stops": 1,
-      "duration_hours": 20.8,
+      "checkin": "15.04.2027",
+      "checkout": "05.05.2027",
+      "nights": 20,
+      "price": 129610,
+      "stops": 0,
+      "duration_hours": null,
       "links": [
         {
           "name": "Aviasales",
-          "url": "https://www.aviasales.ru/search/SVX0304BKK21042"
+          "url": "https://www.aviasales.ru/search/SVX1504BKK05052"
         },
         {
           "name": "Trip.com",
-          "url": "https://www.trip.com/hotels/list?city=359&cityName=Bangkok&checkIn=2027-04-04&checkOut=2027-04-21&adult=2&children=0&crn=1"
+          "url": "https://www.trip.com/hotels/list?city=359&cityName=Bangkok&checkIn=2027-04-15&checkOut=2027-05-05&adult=2&children=0&crn=1"
         },
         {
           "name": "Островок",
-          "url": "https://ostrovok.ru/hotel/thailand/bangkok/?search=yes&dates=04.04.2027-21.04.2027&guests=2"
+          "url": "https://ostrovok.ru/hotel/thailand/bangkok/?search=yes&dates=15.04.2027-05.05.2027&guests=2"
         },
         {
           "name": "Яндекс Путешествия",
-          "url": "https://travel.yandex.ru/hotels/bangkok/?checkinDate=2027-04-04&checkoutDate=2027-04-21&adults=2"
+          "url": "https://travel.yandex.ru/hotels/bangkok/?checkinDate=2027-04-15&checkoutDate=2027-05-05&adults=2"
         }
       ]
     }
