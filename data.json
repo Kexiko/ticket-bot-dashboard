@@ -1,5 +1,5 @@
 {
-  "updated_at": "02.12 21:04",
+  "updated_at": "02.12 21:51",
   "offers": [
     {
       "country": "Индия",
@@ -94,38 +94,6 @@
         {
           "name": "Яндекс Путешествия",
           "url": "https://travel.yandex.ru/hotels/guangzhou/?checkinDate=2027-03-27&checkoutDate=2027-04-11&adults=2"
-        }
-      ]
-    },
-    {
-      "country": "Китай",
-      "group": "Китай (Пекин)",
-      "city": "Пекин",
-      "origin": "SVX",
-      "origin_name": "Екатеринбург",
-      "destination": "BJS",
-      "checkin": "21.03.2027",
-      "checkout": "09.04.2027",
-      "nights": 19,
-      "price": 152014,
-      "stops": 1,
-      "duration_hours": 23.2,
-      "links": [
-        {
-          "name": "Aviasales",
-          "url": "https://www.aviasales.ru/search/SVX2003BJS09042"
-        },
-        {
-          "name": "Trip.com",
-          "url": "https://www.trip.com/hotels/list?city=1&cityName=Beijing&checkIn=2027-03-21&checkOut=2027-04-09&adult=2&children=0&crn=1"
-        },
-        {
-          "name": "Островок",
-          "url": "https://ostrovok.ru/hotel/china/beijing/?search=yes&dates=21.03.2027-09.04.2027&guests=2"
-        },
-        {
-          "name": "Яндекс Путешествия",
-          "url": "https://travel.yandex.ru/hotels/beijing/?checkinDate=2027-03-21&checkoutDate=2027-04-09&adults=2"
         }
       ]
     },
